@@ -27,6 +27,9 @@ ENV/
 Thumbs.db
 Desktop.ini
 
+# Local config (AI git push settings)
+.git-config.json
+
 # Test data
 *.db/
 test_output.txt
